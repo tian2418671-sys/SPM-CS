@@ -1,0 +1,22 @@
+{
+  "display_name": "SPM状态监控系统",
+  "loading_order": 1,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "SPM开发团队",
+  "version": "8.3.0",
+  "homePage": "https://github.com/spm-team/spm-status-monitor",
+  "auto_update": true,
+  "description": "SPM 5.5 MVU化系统的状态监控和数据可视化扩展",
+  "tags": [
+    "SPM",
+    "监控",
+    "数据可视化",
+    "MVU"
+  ],
+  "dependencies": {
+    "SPM 5.5 MVU化系统": ">=5.5.0"
+  }
+}
